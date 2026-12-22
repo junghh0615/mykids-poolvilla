@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>마이키즈풀빌라 | 태안 키즈 독채 풀빌라</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="충남 태안 키즈 독채 풀빌라. 객실마다 실내 개별수영장, 야외수영장, 키즈 놀이시설, 캠핑 바비큐까지 아이와 가족 모두 행복한 마이키즈풀빌라.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="마이키즈풀빌라 | 태안 키즈 독채 풀빌라">
+<meta property="og:description" content="객실마다 실내 개별수영장이 있는 태안 키즈 독채 풀빌라">
+<meta property="og:image" content="https://junghh0615.github.io/mykids-poolvilla/og.jpg">
+<meta property="og:url" content="https://junghh0615.github.io/mykids-poolvilla/">
+<link rel="icon" href="favicon.ico"><link rel="icon" type="image/png" sizes="512x512" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Gowun+Dodum&family=Gaegu:wght@400;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#faf6f0;--sand:#efe6da;--sand2:#e4d8c8;--ink:#3a332d;--soft:#8b8077;--line:#e2d8cb;--green:#2f6a4e;--navy:#26385e;--coral:#ef8a6a;--butter:#f4c95d;--paper:#fff;
+ --en:"Cormorant Garamond",serif;--kr:"Noto Sans KR",sans-serif;--kr2:"Gowun Dodum",sans-serif;--hand:"Gaegu",cursive}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--cream);color:var(--ink);font:300 15px/1.75 var(--kr);-webkit-font-smoothing:antialiased;word-break:keep-all}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{width:min(1240px,92%);margin:0 auto}
+section{position:relative}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- header ---------- */
+header{position:fixed;inset:0 0 auto;height:76px;display:flex;align-items:center;justify-content:space-between;z-index:50;transition:background .35s,box-shadow .35s,color .35s;color:#fff}
+header.on{background:rgba(250,246,240,.96);color:var(--ink);box-shadow:0 1px 0 var(--line);backdrop-filter:blur(8px)}
+.menu-btn{height:76px;display:flex;align-items:center;gap:12px;padding:0 26px;background:none;border:0;font:500 12px var(--kr);letter-spacing:.18em}
+.menu-btn i{display:block;width:24px;height:1.5px;background:currentColor;position:relative}
+.menu-btn i:before,.menu-btn i:after{content:"";position:absolute;left:0;width:24px;height:1.5px;background:currentColor}
+.menu-btn i:before{top:-7px}.menu-btn i:after{top:7px;width:16px}
+.logo{position:absolute;left:50%;transform:translateX(-50%);text-align:center;line-height:1}
+.logo b{display:block;font:600 27px var(--en);letter-spacing:.14em}
+.logo small{display:block;margin-top:5px;font:400 9.5px var(--kr);letter-spacing:.42em}
+.gnb{display:flex;gap:30px;font:500 12.5px var(--kr);letter-spacing:.12em;margin-left:20px}
+.gnb a{opacity:.9;padding:6px 0;position:relative}
+.gnb a:after{content:"";position:absolute;left:50%;right:50%;bottom:0;height:1px;background:currentColor;transition:.3s}
+.gnb a:hover:after{left:0;right:0}
+.hd-l{display:flex;align-items:center}
+.quick{display:flex;height:76px}
+.quick a{width:84px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font:500 11px var(--kr);color:#fff;letter-spacing:.02em}
+.quick a svg{width:24px;height:24px}
+.quick .nv{background:var(--green)}.quick .rs{background:var(--navy)}
+.quick a:hover{filter:brightness(1.1)}
+@media(max-width:1180px){.gnb{display:none}}
+@media(max-width:760px){header{height:62px}.menu-btn{height:62px;padding:0 16px}.menu-btn span{display:none}.logo b{font-size:21px}.logo small{font-size:8px;letter-spacing:.32em}.quick{height:62px}.quick a{width:58px;font-size:10px;gap:3px}.quick a svg{width:19px;height:19px}.quick .nv{display:none}}
+
+/* drawer */
+.drawer{position:fixed;inset:0;z-index:60;background:rgba(40,34,28,.45);opacity:0;visibility:hidden;transition:.35s}
+.drawer.open{opacity:1;visibility:visible}
+.dpanel{position:absolute;inset:0 auto 0 0;width:min(420px,88vw);background:var(--cream);padding:90px 44px 40px;transform:translateX(-100%);transition:transform .45s cubic-bezier(.2,.8,.2,1);overflow:auto}
+.drawer.open .dpanel{transform:none}
+.dpanel .dx{position:absolute;top:22px;left:30px;width:40px;height:40px;border:0;background:none;font-size:30px;line-height:1}
+.dpanel a.m{display:flex;align-items:baseline;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line);font:500 24px var(--en);letter-spacing:.04em}
+.dpanel a.m span{font:400 13px var(--kr2);color:var(--soft)}
+.dpanel .dinfo{margin-top:30px;font-size:13.5px;color:var(--soft);line-height:1.9}
+.dpanel .dq{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:22px}
+.dpanel .dq a{padding:13px;text-align:center;color:#fff;font-weight:500;font-size:13.5px;border-radius:10px}
+
+/* ---------- hero ---------- */
+.hero{height:100vh;height:100svh;min-height:560px;position:relative;overflow:hidden;background:#2b2723;color:#fff}
+.hero #heroMedia,.hero video,.hero .slide,.hero .yt{position:absolute;inset:0;width:100%;height:100%}
+.hero video{object-fit:cover}
+.hero .slide{background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s;transform:scale(1.06)}
+.hero .slide.on{opacity:1;animation:kb 8s linear forwards}
+@keyframes kb{to{transform:scale(1)}}
+.hero .yt iframe{position:absolute;top:50%;left:50%;width:177.78vh;height:56.25vw;min-width:100%;min-height:100%;transform:translate(-50%,-50%);border:0;pointer-events:none}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28) 0,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 55%,rgba(0,0,0,.45))}
+.hero .cap{position:absolute;left:0;right:0;bottom:15vh;z-index:2;text-align:center;padding:0 20px}
+.hero .cap .hand{font:700 26px var(--hand);color:var(--butter);letter-spacing:.02em}
+.hero .cap h1{margin:4px 0 10px;font:500 clamp(44px,7vw,92px)/1 var(--en);letter-spacing:.04em}
+.hero .cap p{margin:0;font:400 15px var(--kr2);letter-spacing:.12em;opacity:.92}
+.scroll{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:2;font:500 10px var(--kr);letter-spacing:.3em;text-align:center}
+.scroll i{display:block;width:1px;height:38px;margin:8px auto 0;background:linear-gradient(#fff,transparent);animation:sc 1.8s infinite}
+@keyframes sc{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.snd{position:absolute;right:26px;bottom:26px;z-index:3;width:56px;height:56px;border-radius:50%;border:1px solid rgba(255,255,255,.7);background:rgba(0,0,0,.15);color:#fff;font:500 9.5px var(--kr);letter-spacing:.1em}
+@media(max-width:760px){.hero .cap{bottom:17vh}.hero .cap .hand{font-size:21px}.hero .cap p{font-size:13px}.snd{right:16px;bottom:84px;width:48px;height:48px}}
+
+/* ---------- headings ---------- */
+.hd2{text-align:center;margin-bottom:46px}
+.hd2 .sl{display:block;width:34px;height:1px;background:var(--ink);margin:0 auto 22px;transform:rotate(-35deg)}
+.hd2 h2{margin:0;font:500 clamp(36px,4.4vw,56px)/1.05 var(--en);letter-spacing:.08em;text-transform:uppercase}
+.hd2 p{margin:12px 0 0;font:400 15px var(--kr2);color:var(--soft)}
+.ghost{display:inline-flex;align-items:center;gap:14px;margin-top:24px;padding:12px 22px;border:1px solid var(--ink);font:500 12px var(--kr);letter-spacing:.14em;background:none;transition:.3s}
+.ghost:after{content:"";width:28px;height:7px;background:linear-gradient(currentColor,currentColor) 0 50%/100% 1px no-repeat;clip-path:polygon(0 45%,80% 45%,80% 0,100% 50%,80% 100%,80% 55%,0 55%)}
+.ghost:hover{background:var(--ink);color:#fff}
+.pill-btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 26px;border-radius:40px;font:500 13.5px var(--kr);background:var(--ink);color:#fff;border:0;transition:.3s}
+.pill-btn.g{background:var(--green)}.pill-btn.o{background:none;border:1px solid var(--ink);color:var(--ink)}
+.pill-btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.12)}
+
+/* ---------- about (editorial) ---------- */
+.about{padding:140px 0 110px;background:linear-gradient(var(--paper),var(--cream))}
+.ab-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:70px;align-items:center}
+.ab-ph{position:relative}
+.ab-ph .m{border-radius:4px;overflow:hidden;aspect-ratio:4/3}
+.ab-ph .m img{width:100%;height:100%;object-fit:cover}
+.ab-ph .s{position:absolute;right:-34px;bottom:-46px;width:42%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:8px solid var(--cream)}
+.ab-ph .s img{width:100%;height:100%;object-fit:cover}
+.ab-tx .en{font:500 30px var(--en);letter-spacing:.1em;margin:0}
+.ab-tx .ko{font:400 15px var(--kr2);color:var(--soft);margin:4px 0 0}
+.ab-tx hr{border:0;border-top:1px solid var(--sand2);margin:28px 0;width:60px}
+.ab-tx .poem{font:400 17px/2 var(--kr2);margin:0 0 18px}
+.ab-tx .body{color:#5d544c;margin:0}
+.ab-tx .sig{margin-top:26px;font:italic 500 18px var(--en);color:var(--soft)}
+.circles{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:120px}
+.circles button{border:0;background:none;padding:0;text-align:center}
+.circles .c{aspect-ratio:1;border-radius:50%;overflow:hidden;transition:transform .5s}
+.circles .c img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.circles button:hover img{transform:scale(1.08)}
+.circles b{display:block;margin-top:16px;font:500 20px var(--en);letter-spacing:.12em}
+.circles span{font:400 13.5px var(--kr2);color:var(--soft)}
+@media(max-width:900px){.about{padding:100px 0 80px}.ab-grid{grid-template-columns:1fr;gap:70px}.ab-ph .s{right:-6px;bottom:-40px;width:38%}.circles{grid-template-columns:repeat(2,1fr);gap:26px 18px;margin-top:80px}}
+
+/* ---------- pill panorama ---------- */
+.pano{padding:40px 0 120px}
+.pill{position:relative;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;height:clamp(260px,34vw,440px);border-radius:999px;overflow:hidden;max-width:1080px;margin:0 auto;z-index:1}
+.pill div{overflow:hidden}
+.pill img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.pill:hover img{transform:scale(1.05)}
+.pano .under{position:relative;margin-top:-140px;padding:170px 0 46px;background:var(--sand)}
+.pano .under .wrap{display:flex;align-items:center;gap:26px}
+.pano .under hr{flex:1;border:0;border-top:1px solid #a79a8b}
+.pano .under p{margin:0;font:400 16px var(--kr2);white-space:nowrap}
+@media(max-width:760px){.pill{grid-template-columns:1fr 1fr;height:300px;border-radius:160px;gap:6px}.pill div:nth-child(3){display:none}.pano .under{margin-top:-110px;padding:136px 0 34px}.pano .under p{white-space:normal;font-size:14.5px;text-align:center}.pano .under hr{display:none}}
+
+/* ---------- rooms carousel ---------- */
+.rooms{padding:30px 0 140px;overflow:hidden}
+.rtrack{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px max(4vw,calc((100vw - 1240px)/2)) 40px;scrollbar-width:none}
+.rtrack::-webkit-scrollbar{display:none}
+.rcard{flex:0 0 min(520px,82vw);scroll-snap-align:center;border:0;background:none;padding:0;text-align:center;position:relative}
+.rcard .ph{aspect-ratio:4/3.1;overflow:hidden;border-radius:6px}
+.rcard .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.rcard:hover .ph img{transform:scale(1.05)}
+.rcard .card{position:relative;margin:-72px auto 0;width:76%;background:var(--paper);padding:26px 20px 24px;box-shadow:0 14px 30px rgba(70,55,40,.08)}
+.rcard .card .no{font:700 18px var(--hand);color:var(--coral)}
+.rcard .card h3{margin:2px 0 4px;font:500 30px var(--en);letter-spacing:.06em}
+.rcard .card .ko{font:400 14px var(--kr2)}
+.rcard .card .cap{margin-top:8px;font-size:13px;color:var(--soft)}
+.rcard .card .cnt{display:inline-block;margin-top:14px;padding:6px 14px;border-radius:30px;background:var(--cream);font-size:12px;color:var(--ink)}
+.rnav{display:flex;justify-content:center;gap:10px}
+.sq{width:50px;height:50px;border:0;background:#3a332d;color:#fff;font-size:18px;display:grid;place-items:center;transition:.3s}
+.sq:hover{background:var(--green)}
+.sq.lt{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+
+/* ---------- diagonal banner ---------- */
+.diag{height:clamp(300px,40vw,520px);position:relative;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 82%,0 100%)}
+.diag img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.diag:after{content:"";position:absolute;inset:0;background:rgba(30,25,20,.22)}
+.diag .t{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding-bottom:4%}
+.diag .t h2{margin:0;font:500 clamp(34px,5vw,64px)/1 var(--en);letter-spacing:.12em}
+.diag .t p{margin:10px 0 0;font:700 clamp(20px,2.2vw,28px) var(--hand)}
+@media(max-width:760px){.diag{clip-path:polygon(0 0,100% 0,100% 88%,0 100%)}.diag .t h2{font-size:30px;letter-spacing:.06em;line-height:1.25}}
+
+/* ---------- facility slider ---------- */
+.fac{padding:120px 0 120px}
+.fband{position:relative;margin-top:10px}
+.fband:before{content:"";position:absolute;left:0;right:0;top:10%;height:62%;background:var(--sand)}
+.fgrid{position:relative;display:grid;grid-template-columns:330px 1fr;gap:40px;align-items:center}
+.ftx .k{font:400 15px var(--kr2);color:var(--soft)}
+.ftx h3{margin:4px 0 0;font:500 clamp(34px,3.6vw,48px)/1.1 var(--en);letter-spacing:.06em;text-transform:uppercase}
+.ftx p{margin:18px 0 0;font-size:14.5px;color:#5d544c;min-height:5.2em}
+.ftx .fee{display:inline-block;margin-top:12px;padding:5px 12px;border-radius:30px;background:var(--paper);font-size:12.5px;color:var(--green);font-weight:500}
+.ftx .ctl{display:flex;gap:8px;margin-top:30px;align-items:center}
+.ftx .ctl span{margin-left:14px;font:500 15px var(--en);letter-spacing:.1em}
+.fimg{aspect-ratio:16/10;overflow:hidden;position:relative;background:#ddd}
+.fimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s}
+.fimg img.on{opacity:1}
+.fthumbs{display:flex;gap:10px;overflow-x:auto;margin-top:26px;scrollbar-width:none;padding-bottom:4px}
+.fthumbs::-webkit-scrollbar{display:none}
+.fthumbs button{flex:0 0 116px;border:0;padding:0;background:none;text-align:left;opacity:.55;transition:.3s}
+.fthumbs button.on,.fthumbs button:hover{opacity:1}
+.fthumbs img{width:116px;height:78px;object-fit:cover;border-radius:4px}
+.fthumbs small{display:block;margin-top:6px;font-size:12px;line-height:1.35}
+@media(max-width:900px){.fac{padding:90px 0}.fgrid{grid-template-columns:1fr;gap:22px}.fband:before{top:auto;bottom:-20px;height:60%}.ftx{order:2}.ftx p{min-height:0}.fthumbs button{flex-basis:96px}.fthumbs img{width:96px;height:66px}}
+
+/* ---------- playful blobs ---------- */
+.joy{padding:40px 0 130px}
+.blobs{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;align-items:start}
+.blob{text-align:center;border:0;background:none;padding:0}
+.blob:nth-child(2){margin-top:90px}
+.blob .sh{aspect-ratio:1;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath d='M100 8c19 0 33 14 36 31 15-9 35-6 46 9s7 35-6 46c14 9 21 28 12 45s-29 24-45 15c-1 19-16 34-35 35s-35-13-38-31c-16 9-37 5-47-11s-5-36 10-46C18 92 12 72 22 56s31-20 46-10c2-21 14-38 32-38z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath d='M100 8c19 0 33 14 36 31 15-9 35-6 46 9s7 35-6 46c14 9 21 28 12 45s-29 24-45 15c-1 19-16 34-35 35s-35-13-38-31c-16 9-37 5-47-11s-5-36 10-46C18 92 12 72 22 56s31-20 46-10c2-21 14-38 32-38z'/%3E%3C/svg%3E") center/contain no-repeat}
+.blob:nth-child(2) .sh{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath d='M56 40c10-24 46-30 62-10 14-14 42-10 50 10 24 2 34 32 20 50 16 16 8 46-14 52 0 24-28 38-48 26-14 18-46 16-56-4-24 4-42-20-32-42-20-12-18-44 4-54-2-16 6-28 14-28z'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath d='M56 40c10-24 46-30 62-10 14-14 42-10 50 10 24 2 34 32 20 50 16 16 8 46-14 52 0 24-28 38-48 26-14 18-46 16-56-4-24 4-42-20-32-42-20-12-18-44 4-54-2-16 6-28 14-28z'/%3E%3C/svg%3E")}
+.blob:nth-child(3) .sh{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath d='M100 6c52 0 94 38 94 92 0 50-36 96-94 96S6 150 6 98 48 6 100 6z'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath d='M100 6c52 0 94 38 94 92 0 50-36 96-94 96S6 150 6 98 48 6 100 6z'/%3E%3C/svg%3E")}
+.blob .sh img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.blob:hover .sh img{transform:scale(1.06)}
+.blob h3{margin:20px 0 4px;font:700 30px var(--hand);letter-spacing:.06em;color:var(--green)}
+.blob:nth-child(2) h3{color:var(--coral)}.blob:nth-child(3) h3{color:var(--navy)}
+.blob p{margin:0;font:400 15px/1.7 var(--kr2);color:#5d544c}
+@media(max-width:760px){.blobs{grid-template-columns:1fr 1fr;gap:20px}.blob:nth-child(2){margin-top:60px}.blob:nth-child(3){grid-column:1/-1;width:62%;margin:0 auto}.blob h3{font-size:25px;margin-top:12px}.blob p{font-size:13.5px}}
+
+/* ---------- offers (numbered) ---------- */
+.offers{padding:120px 0;background:var(--paper)}
+.ochips{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:-14px 0 40px}
+.ochips button{padding:8px 18px;border-radius:30px;border:1px solid var(--line);background:none;font-size:13px}
+.ochips button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.ogrid{display:grid;grid-template-columns:repeat(3,1fr);gap:44px 30px}
+.oc{display:block}
+.oc .ph{aspect-ratio:4/3;overflow:hidden;position:relative}
+.oc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.oc:hover .ph img{transform:scale(1.05)}
+.oc .num{display:block;margin-top:18px;font:500 20px var(--en);color:var(--soft);letter-spacing:.06em}
+.oc .tag{font:500 11px var(--kr);letter-spacing:.14em;color:var(--green)}
+.oc h3{margin:6px 0 6px;font:500 17px/1.5 var(--kr)}
+.oc p{margin:0;font-size:13.5px;color:var(--soft);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.oc .dt{margin-top:10px;font-size:12px;color:var(--coral)}
+.ocenter{text-align:center;margin-top:50px}
+@media(max-width:900px){.offers{padding:90px 0}.ogrid{grid-template-columns:1fr 1fr;gap:34px 16px}.oc h3{font-size:15px}}
+@media(max-width:520px){.ogrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -4vw;padding:0 4vw 6px;scrollbar-width:none}.ogrid::-webkit-scrollbar{display:none}.oc{flex:0 0 78%;scroll-snap-align:start}}
+
+/* ---------- gallery ---------- */
+.gal{padding:130px 0}
+.gtabs{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:-14px 0 34px}
+.gtabs button{padding:8px 16px;border:0;border-radius:30px;background:none;font-size:13.5px;color:var(--soft)}
+.gtabs button.on{background:var(--sand);color:var(--ink);font-weight:500}
+.ggrid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:12px;grid-auto-flow:dense}
+.ggrid button{border:0;padding:0;overflow:hidden;border-radius:6px;background:var(--sand)}
+.ggrid button.w{grid-column:span 2;grid-row:span 2}
+.ggrid img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.ggrid button:hover img{transform:scale(1.06)}
+.gfoot{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:36px;font-size:13px;color:var(--soft)}
+@media(max-width:760px){.gal{padding:90px 0}.ggrid{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:8px}.gtabs{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.gtabs button{flex:none}}
+
+/* ---------- guide ---------- */
+.guide{padding:130px 0;background:var(--sand)}
+.g-grid{display:grid;grid-template-columns:380px 1fr;gap:40px;align-items:start}
+.rate{background:var(--paper);border-radius:20px;padding:34px 30px;position:sticky;top:100px}
+.rate h4{margin:0 0 18px;font:500 26px var(--en);letter-spacing:.06em}
+.rate .r{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.rate .r b{font-weight:500;white-space:nowrap}
+.rate .acct{margin-top:20px;padding:16px;border-radius:12px;background:var(--cream);font-size:13px;line-height:1.8}
+.rate .acct b{display:block;font-weight:500}
+.rate .pill-btn{width:100%;margin-top:20px}
+.guide details{background:var(--paper);border-radius:16px;margin-bottom:12px;overflow:hidden}
+.guide summary{list-style:none;padding:22px 26px;font:500 16px var(--kr);display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+.guide summary::-webkit-details-marker{display:none}
+.guide summary:after{content:"+";font:300 24px var(--kr);color:var(--soft);transition:.3s}
+.guide details[open] summary:after{transform:rotate(45deg)}
+.guide details ul{margin:0;padding:0 26px 22px 44px;font-size:14px;color:#5d544c}
+.guide details li{margin-bottom:6px}
+.guide details h5{margin:4px 26px 8px;font:500 14px var(--kr);color:var(--green)}
+.refund{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 26px 16px}
+.refund div{background:var(--cream);border-radius:12px;padding:14px 8px;text-align:center;font-size:12px;color:var(--soft);line-height:1.5}
+.refund b{display:block;font:500 22px var(--en);color:var(--coral)}
+@media(max-width:900px){.guide{padding:90px 0}.g-grid{grid-template-columns:1fr}.rate{position:static}.refund{grid-template-columns:1fr 1fr}}
+
+/* ---------- travel ---------- */
+.trav{padding:130px 0}
+.tlist{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.tlist div{padding:28px 26px 30px 0;border-bottom:1px solid var(--line)}
+.tlist div:not(:nth-child(3n)){border-right:1px solid var(--line);padding-right:26px}
+.tlist div:not(:nth-child(3n+1)){padding-left:26px}
+.tlist span{font:500 18px var(--en);color:var(--coral)}
+.tlist h4{margin:6px 0 6px;font:500 17px var(--kr)}
+.tlist p{margin:0;font-size:13.5px;color:var(--soft)}
+@media(max-width:900px){.trav{padding:90px 0}.tlist{grid-template-columns:1fr}.tlist div{border-right:0!important;padding:22px 0!important}}
+
+/* ---------- location ---------- */
+.loc{padding:30px 0 140px}
+.l-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.arch{aspect-ratio:4/4.6;border-radius:999px 999px 6px 6px;overflow:hidden}
+.arch img{width:100%;height:100%;object-fit:cover}
+.loc dl{margin:30px 0;display:grid;grid-template-columns:90px 1fr;gap:14px 10px;font-size:14.5px}
+.loc dt{font:500 15px var(--en);letter-spacing:.12em;color:var(--soft)}
+.loc dd{margin:0}
+.loc .bt{display:flex;gap:8px;flex-wrap:wrap}
+@media(max-width:900px){.loc{padding:10px 0 100px}.l-grid{grid-template-columns:1fr;gap:40px}.arch{aspect-ratio:1;border-radius:999px 999px 6px 6px;max-width:440px;width:100%;margin:0 auto}.loc .hd2{text-align:left}.loc .hd2 .sl{margin-left:0}}
+
+/* ---------- footer ---------- */
+footer{background:#2c3a32;color:#d9d3c8;padding:70px 0 120px;font-size:13px;line-height:1.9}
+footer .flogo b{display:block;font:600 26px var(--en);letter-spacing:.14em;color:#fff}
+footer .flogo small{font-size:9.5px;letter-spacing:.42em}
+footer p{margin:0}
+footer .fi{margin-top:26px}
+footer .cp{margin-top:22px;opacity:.6;font-size:11.5px;letter-spacing:.06em}
+
+/* ---------- floating ---------- */
+.fab{position:fixed;right:24px;bottom:24px;z-index:40;display:flex;flex-direction:column;align-items:center;gap:10px;opacity:0;transform:translateY(20px);pointer-events:none;transition:.4s}
+.fab.on{opacity:1;transform:none;pointer-events:auto}
+.fab .ev{width:58px;height:58px;border-radius:50%;border:0;background:var(--butter);color:var(--ink);font:700 18px var(--hand);box-shadow:0 8px 20px rgba(0,0,0,.15)}
+.fab .rv{width:82px;height:82px;border-radius:50%;background:#2a2622;color:#fff;display:grid;place-items:center;text-align:center;font:500 13px/1.3 var(--kr);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.fab .rv:hover{background:var(--green)}
+.mbar{display:none}
+@media(max-width:760px){.fab{display:none}.mbar{display:grid;grid-template-columns:1fr 1fr 1.3fr;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--paper);box-shadow:0 -1px 0 var(--line);transform:translateY(100%);transition:.35s}.mbar.on{transform:none}.mbar a,.mbar button{padding:16px 0 calc(16px + env(safe-area-inset-bottom));text-align:center;border:0;background:none;font:500 14px var(--kr)}.mbar .r{background:var(--navy);color:#fff}footer{padding-bottom:110px}}
+
+/* ---------- room modal ---------- */
+.mmodal{position:fixed;inset:0;z-index:80;background:rgba(40,34,28,.55);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;visibility:hidden;transition:.3s}
+.mmodal.open{opacity:1;visibility:visible}
+.rm{width:min(1120px,100%);max-height:calc(100svh - 40px);background:var(--cream);border-radius:20px;display:grid;grid-template-columns:380px 1fr;overflow:hidden;position:relative}
+.rm .x{position:absolute;top:14px;right:14px;z-index:2;width:42px;height:42px;border-radius:50%;border:0;background:var(--ink);color:#fff;font-size:22px;line-height:1}
+.rm .body{padding:40px 34px;overflow:auto}
+.rm h3{margin:0;font:500 38px var(--en);letter-spacing:.06em}
+.rm .cap{margin:4px 0 16px;color:var(--soft);font-size:13.5px}
+.rm h5{margin:22px 0 6px;font:500 14px var(--kr);color:var(--green)}
+.rm p,.rm li{font-size:13.5px;color:#5d544c}
+.rm ul{padding-left:18px;margin:0}
+.rm .pc{display:block;margin-top:14px;font-size:12px;color:var(--soft)}
+.rm .shots{overflow:auto;padding:14px;background:var(--paper)}
+.rm .sg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.rm .sg button{border:0;padding:0;aspect-ratio:4/3;overflow:hidden;border-radius:6px}
+.rm .sg button:first-child{grid-column:span 3;aspect-ratio:16/9}
+.rm .sg img{width:100%;height:100%;object-fit:cover}
+@media(max-width:900px){.rm{grid-template-columns:1fr;overflow:auto}.rm .body{overflow:visible;padding:34px 22px 10px}.rm .shots{overflow:visible}.rm .sg{grid-template-columns:1fr 1fr}.rm .sg button:first-child{grid-column:span 2}}
+
+/* ---------- popup ---------- */
+.pop{width:min(660px,100%);max-height:calc(100svh - 64px);display:flex;flex-direction:column;background:var(--paper);border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.pop-hd{display:flex;align-items:center;gap:12px;padding:14px 14px 14px 24px;flex:none}
+.pop-hd b{font:500 24px var(--en);letter-spacing:.06em;margin-right:auto}
+.pop-hd b em{font:700 17px var(--hand);color:var(--coral);font-style:normal;margin-left:8px;letter-spacing:0}
+.pop-hd span{font:500 15px var(--en);color:var(--soft)}
+.pop-x{width:40px;height:40px;border-radius:50%;border:0;background:var(--ink);color:#fff;display:grid;place-items:center;flex:none}
+.pop-x svg{width:16px;height:16px;stroke:currentColor;stroke-width:2.2;fill:none}
+.pop-track{display:grid;grid-auto-flow:column;grid-auto-columns:50%;gap:0;overflow-x:auto;overflow-y:auto;scroll-snap-type:x mandatory;scrollbar-width:none;min-height:0;flex:1;padding:0 8px}
+.pop-track::-webkit-scrollbar{display:none}
+.pc2{scroll-snap-align:start;display:flex;flex-direction:column;padding:0 8px}
+.pc2 .ph{aspect-ratio:4/3;overflow:hidden;border-radius:14px;position:relative;flex:none}
+.pc2 .ph img{width:100%;height:100%;object-fit:cover}
+.pc2 .bdg{position:absolute;left:10px;top:10px;background:rgba(255,255,255,.92);color:var(--green);font:500 10.5px var(--kr);letter-spacing:.1em;padding:5px 10px;border-radius:30px}
+.pc2 .tx{padding:14px 4px 16px}
+.pc2 h3{font:500 16px/1.45 var(--kr);margin:0 0 4px}
+.pc2 p{font-size:13px;line-height:1.6;color:var(--soft);margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.pop-ft{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px 12px 22px;border-top:1px solid var(--line);font-size:13px;flex:none}
+.pop-ft label{display:flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap;min-width:0;overflow:hidden}
+.pop-ft input{width:16px;height:16px;accent-color:var(--green)}
+.pop-ft .pnav{display:flex;align-items:center;gap:6px;flex:none}
+.pop-ft .pnav .ar{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:none;font-size:18px;line-height:1}
+.pop-ft .pclose{height:40px;padding:0 22px;border-radius:40px;border:0;background:var(--ink);color:#fff;font-size:14px;font-weight:500;margin-left:4px;white-space:nowrap}
+@media(max-width:640px){#popModal{padding:20px 22px}.pop{width:min(380px,100%);max-height:calc(100svh - 120px)}.pop-track{grid-auto-columns:100%}.pc2 .ph{aspect-ratio:16/10}.pop-hd{padding:12px 12px 12px 18px}.pop-hd b{font-size:21px}.pop-ft{padding:10px 10px 10px 14px}.pop-ft label{font-size:12px;gap:6px}.pop-ft .pnav .ar{width:36px;height:38px}.pop-ft .pclose{height:38px;padding:0 16px}}
+
+/* ---------- lightbox ---------- */
+.lb{position:fixed;inset:0;z-index:95;background:rgba(20,17,14,.96);display:flex;flex-direction:column;opacity:0;visibility:hidden;transition:.3s;color:#fff}
+.lb.open{opacity:1;visibility:visible}
+.lb-top{display:flex;justify-content:space-between;align-items:center;padding:16px 22px}
+.lb-top b{font:500 20px var(--en);letter-spacing:.06em;margin-right:12px}
+.lb-top span{font-size:13px;opacity:.7}
+.lb-top button{width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:26px;line-height:1}
+.lb-stage{flex:1;position:relative;display:flex;align-items:center;justify-content:center;min-height:0;padding:0 70px}
+.lb-stage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:4px}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:28px}
+.lb-nav.p{left:12px}.lb-nav.n{right:12px}
+.lb-th{display:flex;gap:6px;overflow-x:auto;padding:14px 22px 18px;scrollbar-width:none}
+.lb-th button{flex:0 0 74px;height:52px;border:0;padding:0;opacity:.4;border-radius:4px;overflow:hidden}
+.lb-th button.on{opacity:1;outline:2px solid #fff}
+.lb-th img{width:100%;height:100%;object-fit:cover}
+@media(max-width:760px){.lb-stage{padding:0 8px}.lb-nav{width:42px;height:42px;font-size:22px}.lb-th button{flex-basis:58px;height:42px}}
+</style>
+</head>
+<body>
+<script src="config.js"></script>
+
+
+<header id="hd">
+  <div class="hd-l">
+    <button class="menu-btn" id="openNav" aria-label="메뉴 열기"><i></i><span>MENU</span></button>
+    <nav class="gnb" aria-label="주요 메뉴"><a href="#about">ABOUT</a><a href="#rooms">ROOMS</a><a href="#facility">FACILITY</a><a href="#offers">SPECIAL</a></nav>
+  </div>
+  <a class="logo" href="#top"><b>MY KIDS</b><small>POOL VILLA · TAEAN</small></a>
+  <div class="quick">
+    <a class="nv" href="#" data-naver target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="3" fill="#fff"/><path d="M7 6.5h3.3l3.5 5.2V6.5H17v11h-3.3l-3.5-5.2v5.2H7z" fill="#2f6a4e"/></svg>네이버예약</a>
+    <a class="rs" href="#" data-rsv><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M7.5 14h2M11 14h2M14.5 14h2M7.5 17.5h2M11 17.5h2" stroke-linecap="round"/></svg>실시간예약</a>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="dpanel">
+    <button class="dx" id="closeNav" aria-label="메뉴 닫기">×</button>
+    <a class="m" href="#about">About<span>소개</span></a>
+    <a class="m" href="#rooms">Rooms<span>객실</span></a>
+    <a class="m" href="#facility">Facility<span>부대시설</span></a>
+    <a class="m" href="#offers">Special<span>스페셜 오퍼</span></a>
+    <a class="m" href="#gallery">Gallery<span>갤러리</span></a>
+    <a class="m" href="#guide">Reservation<span>예약안내</span></a>
+    <a class="m" href="#travel">Travel<span>주변 여행지</span></a>
+    <a class="m" href="#location">Location<span>오시는 길</span></a>
+    <div class="dq"><a href="#" data-naver target="_blank" rel="noopener" style="background:var(--green)">네이버예약</a><a href="#" data-rsv style="background:var(--navy)">실시간예약</a></div>
+    <div class="dinfo">예약문의 010-2814-4814<br>충남 태안군 소원면 시목길 196</div>
+  </div>
+</div>
+
+<section class="hero" id="top">
+  <div id="heroMedia"></div>
+  <div class="cap">
+    <div class="hand">아이도, 엄마 아빠도 행복한 하루</div>
+    <h1>My Kids Pool Villa</h1>
+    <p>충남 태안 · 키즈 독채 풀빌라</p>
+  </div>
+  <div class="scroll">SCROLL<i></i></div>
+  <div id="heroMeta"></div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="ab-grid">
+      <div class="ab-ph reveal"><div class="m"><img data-k="ex/04585" alt="조명이 켜진 마이키즈풀빌라 정원"></div><div class="s"><img data-k="r2/04382" alt="마이 쮸 거실"></div></div>
+      <div class="ab-tx reveal">
+        <p class="en">MY KIDS POOL VILLA</p>
+        <p class="ko">마이키즈풀빌라</p>
+        <hr>
+        <p class="poem">하늘과 바다, 그리고 아이의 웃음소리<br>함께이기에 배가 되는 행복</p>
+        <p class="body">아름답고 한적한 태안의 자연 속, 개별 실내수영장을 품은 세 채의 독채 풀빌라. 아이들은 마음껏 뛰놀고, 일상에 지친 어른들은 편히 쉬어 가는 곳으로 정성껏 준비했습니다. 행복한 가족의 웃음소리가 끊이지 않을 마법 같은 공간으로 초대합니다.</p>
+        <p class="sig">A place where little ones play and families rest</p>
+      </div>
+    </div>
+    <div class="circles" id="circles"></div>
+  </div>
+</section>
+
+<section class="pano">
+  <div class="wrap"><div class="pill reveal"><div><img data-k="ex/04342" alt="잔디 정원"></div><div><img data-k="ex/04591" alt="마이키즈풀빌라 야경"></div><div><img data-k="ex/04328" alt="야외 놀이터"></div></div></div>
+  <div class="under"><div class="wrap"><hr><p>아이와 함께 웃음이 가득한 곳, 마이키즈풀빌라로 초대합니다.</p></div></div>
+</section>
+
+<section class="rooms" id="rooms">
+  <div class="wrap hd2 reveal"><span class="sl"></span><h2>Rooms</h2><p>개별 실내수영장을 품은 세 채의 독채 풀빌라</p><button class="ghost" id="viewRooms" type="button">VIEW ALL ROOMS</button></div>
+  <div class="rtrack" id="rtrack"></div>
+  <div class="rnav"><button class="sq lt" id="rPrev" aria-label="이전 객실">‹</button><button class="sq" id="rNext" aria-label="다음 객실">›</button></div>
+</section>
+
+<section class="diag"><img data-k="ex/04555" alt="해 질 녘 마이키즈풀빌라"><div class="t"><h2>PLAY · REST · TOGETHER</h2><p>오늘은 우리 가족이 주인공!</p></div></section>
+
+<section class="fac" id="facility">
+  <div class="wrap">
+    <div class="hd2 reveal"><span class="sl"></span><h2>Facility</h2><p>아이는 마음껏 뛰놀고, 어른은 편히 쉬는 시간</p></div>
+    <div class="fband reveal">
+      <div class="fgrid">
+        <div class="ftx" id="ftx"></div>
+        <div class="fimg" id="fimg"></div>
+      </div>
+    </div>
+    <div class="fthumbs" id="fthumbs"></div>
+  </div>
+</section>
+
+<section class="joy">
+  <div class="wrap">
+    <div class="hd2 reveal"><span class="sl"></span><h2>Kids Joy</h2><p>마이키즈에서만 만나는 즐거움</p></div>
+    <div class="blobs reveal">
+      <button class="blob" data-f="1"><div class="sh"><img data-k="r2/04434" alt="실내 개별수영장"></div><h3>POOL</h3><p>객실마다 미끄럼틀이 있는<br>실내 개별수영장</p></button>
+      <button class="blob" data-f="2"><div class="sh"><img data-k="ex/04355" alt="잔디 운동장"></div><h3>PLAYGROUND</h3><p>초록 잔디 위에서<br>마음껏 뛰노는 놀이터</p></button>
+      <button class="blob" data-f="8"><div class="sh"><img data-k="ex/04567" alt="야외 캠핑 바비큐"></div><h3>BBQ &amp; FIRE</h3><p>조명 아래 캠핑 바비큐와<br>따뜻한 불멍</p></button>
+    </div>
+  </div>
+</section>
+
+<section class="offers" id="offers">
+  <div class="wrap">
+    <div class="hd2 reveal"><span class="sl"></span><h2>Special</h2><p>마이키즈풀빌라가 준비한 혜택과 소식</p></div>
+    <div class="ochips" id="offChips"></div>
+    <div class="ogrid" id="offGrid"></div>
+    <div class="ocenter"><button class="ghost" id="openPop" type="button">이벤트 한눈에 보기</button></div>
+  </div>
+</section>
+
+<section class="gal" id="gallery">
+  <div class="wrap">
+    <div class="hd2 reveal"><span class="sl"></span><h2>Gallery</h2><p>사계절 아름다운 마이키즈풀빌라의 모든 공간</p></div>
+    <div class="gtabs" id="galTabs"></div>
+    <div class="ggrid" id="galGrid"></div>
+    <div class="gfoot"><span id="galCount"></span><button class="pill-btn o" id="galMore" type="button">사진 더 보기</button></div>
+  </div>
+</section>
+
+<section class="guide" id="guide">
+  <div class="wrap">
+    <div class="hd2 reveal"><span class="sl"></span><h2>Reservation</h2><p>꼼꼼히 확인하시고 예약해 주세요</p></div>
+    <div class="g-grid">
+      <div class="rate reveal">
+        <h4>Rates &amp; Options</h4>
+        <div class="r">입실 / 퇴실<b>15:00 / 11:00</b></div>
+        <div class="r">기준인원 초과 (1인)<b>30,000원</b></div>
+        <div class="r">실내수영장 미중온수 32도<b>50,000원</b></div>
+        <div class="r">실내수영장 중상온수 35도<b>70,000원</b></div>
+        <div class="r">7·8월 미온수 24~27도<b>30,000원</b></div>
+        <div class="r">실내 BBQ (전기그릴)<b>20,000원</b></div>
+        <div class="r">야외 캠핑 BBQ<b>50,000원</b></div>
+        <div class="r">불멍 (1망 / 추가 1망)<b>30,000 / 20,000원</b></div>
+        <div class="acct">입금계좌<b>수협 2010-1056-7494 전미영</b><b>신협 132-143-930831 김정이</b></div>
+        <a class="pill-btn g" href="#" data-rsv>실시간 예약하기</a>
+      </div>
+      <div class="reveal">
+<details open><summary>예약 안내</summary><ul>
+        <li>예약하기 → 입금 → 입금확인 순으로 진행됩니다. 실시간 예약 페이지에서 날짜를 확인하신 뒤 전화 또는 인터넷으로 예약해 주세요.</li>
+        <li>예약 후 24시간 이내 입금해 주셔야 하며, 당일 예약은 예약 후 바로 입금해 주세요. 하루 전·당일 예약은 3시간 내 결제 시 확정됩니다.</li>
+        <li>입금 확인 후 펜션에서 안내 문자를 보내드리며, 연락 없이 미입금 시 자동 취소됩니다.</li>
+        <li>12개월 이상의 유아는 인원에 포함됩니다.</li>
+        <li>성인은 최대 6인까지 예약 가능합니다. (더블 패밀리 침대 2 / 매트리스 4개 구성으로 3가족 이상 불가) 단, 성인 한두 명 초과로 예약이 어려운 경우 불편 사항을 감수하시는 가족은 진행 가능합니다.</li>
+        <li>각 객실 매트리스는 코웨이 매트리스 홈 케어 서비스로 위생 관리하고 있습니다.</li>
+      </ul></details>
+<details><summary>입실 · 퇴실</summary><ul>
+        <li>입실 오후 3시, 퇴실 다음날 오전 11시입니다. 입실시간 전에는 청소 및 객실 점검으로 입실이 불가합니다.</li>
+        <li>22시 이후 도착 시 사전에 연락 부탁드립니다.</li>
+        <li>퇴실 전 잊으신 물건이 없는지 확인해 주시고, 시설물과 소모품은 원위치에 정돈해 주세요.</li>
+        <li>퇴실 시 열쇠는 꼭 반납해 주시고, 파손된 물건이나 불편했던 점을 말씀해 주시면 반영하겠습니다.</li>
+      </ul></details>
+<details><summary>수영장 · 바비큐 · 불멍</summary>
+        <h5>실내 개별수영장 온수 (예약 시 필수 선택)</h5><ul>
+        <li>미중온수 30~32도 50,000원 / 중상온수 33~35도 70,000원(동절기 추천) · 밤 10시까지 유지</li>
+        <li>7·8월 하절기 전용 미온수 24~27도 30,000원</li>
+        <li>홈페이지·네이버 예약 시 옵션 선택 추가결제, 예약 시 미결제 고객은 자동 신청 후 현장결제 (제휴사 추가요금은 모두 현장결제)</li>
+        <li>네이버·입금 예약에 한하여 연박 시 1박 온수 무료 제공</li></ul>
+        <h5>수영장 이용 준수사항 (야외·실내 공통)</h5><ul>
+        <li>영유아 방수기저귀 필수 (미착용 시 여과기 케어 비용 청구)</li>
+        <li>보호자 동반 필수 · 아쿠아 신발 필수 · 비치된 이용수칙 준수</li>
+        <li>부주의에 의한 안전사고는 본 펜션이 책임지지 않습니다.</li></ul>
+        <h5>바비큐 · 불멍</h5><ul>
+        <li>실내 BBQ: 원적외선 바이오 전기그릴, 날씨와 상관없이 이용 가능 · 인원 무관 20,000원 (입실 시 관리실에서 그릴 수령)</li>
+        <li>야외 캠핑 BBQ: 오후 5시~밤 10시 (마지막 불 피우는 시간 7시) · 인원 무관 50,000원 · 우천·강풍 시 이용 불가(전액 환불)</li>
+        <li>불멍: 오후 6시~밤 10시 (마지막 불 피우는 시간 8시) · 장작 1망 30,000원 / 추가 1망 20,000원 · 우천 시 진행 불가</li>
+        <li>마시멜로, 고구마 굽기 가능 (개별 준비)</li></ul>
+      </details>
+<details><summary>침구 · 수건 · 보증금</summary><ul>
+        <li>추가 침구: 6인까지 미지급 / 7~8인 이불 1세트(이불장) / 3동 9인 이상 이불장 1세트 + 추가 1세트</li>
+        <li>수건: 1박 인원수×2 (세면 타월 + 바스 타월) 예) 8인 세면 타월 12장 + 바스 타월 4장 · 추가 지급 불가 · 연박 시 동일하게 추가 지급</li>
+        <li>보증금은 파손, 배변·토사물 등으로 인한 세탁, 수영장·객실 훼손 사용이 아니면 모두 돌려드립니다.</li>
+      </ul></details>
+<details><summary>환불 규정</summary>
+        <div class="refund">
+          <div><b>30%</b>이용 15~11일 전</div>
+          <div><b>50%</b>이용 10~6일 전</div>
+          <div><b>70%</b>이용 5~3일 전</div>
+          <div><b>100%</b>이용 2일 전~당일<br>(환불불가)</div>
+        </div><ul>
+        <li>표기된 비율은 취소 위약금이며, 환불금액은 숙박료 총액 기준으로 계산됩니다.</li>
+        <li>예약 후 취소 시 30% 기본 취소수수료가 발생하며, 예약일 변경 수수료도 취소 수수료와 동일합니다.</li>
+        <li>예약금만 입금한 경우 전액 환불되지 않습니다. 고객님 사정에 의한 날짜 변경도 예약 취소에 해당합니다.</li>
+        <li>입금 시 반드시 예약자명으로 입금해 주시고, 다를 경우 꼭 연락 주세요. 환불은 입금자명으로 송금수수료를 제외하고 입금됩니다.</li>
+        <li>당일 예약·입금 후 당일 취소하셔도 예약일 기준으로 환불규정이 적용됩니다.</li>
+      </ul></details>
+<details><summary>시설 이용 유의사항</summary><ul>
+        <li>방범 및 화재예방을 위해 건물 외부에 CCTV가 설치되어 있습니다.</li>
+        <li>실내·외 안전사고의 책임은 본인과 아동의 보호자에게 있습니다. 보호자께서는 아동과 함께 활동해 주세요.</li>
+        <li>시설물·집기 파손 및 분실 시 사용자에게 배상 책임이 있습니다.</li>
+        <li>전 객실 반려동물 동반 및 방문객 입실이 불가합니다.</li>
+        <li>실내 금연이며, 객실 내 화재 위험 물질(화약, 폭죽, 개인그릴)은 사용하실 수 없습니다.</li>
+        <li>퇴실 시 기본적인 정리정돈 부탁드립니다.</li>
+      </ul></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trav" id="travel">
+  <div class="wrap">
+    <div class="hd2 reveal"><span class="sl"></span><h2>Travel</h2><p>펜션 주변 여행지</p></div>
+    <div class="tlist reveal" id="tlist"></div>
+  </div>
+</section>
+
+<section class="loc" id="location">
+  <div class="wrap l-grid">
+    <div class="arch reveal"><img data-k="ex/04552" alt="마이키즈풀빌라 전경과 주차장"></div>
+    <div class="reveal">
+      <div class="hd2" style="text-align:left;margin-bottom:0"><span class="sl" style="margin-left:0"></span><h2>Location</h2><p>오시는 길</p></div>
+      <dl>
+        <dt>ADDRESS</dt><dd>충남 태안군 소원면 시목길 196<br><span style="font-size:12.5px;color:var(--soft)">내비게이션에 위 주소를 입력해 주세요.</span></dd>
+        <dt>CALL</dt><dd><a href="tel:01028144814">010-2814-4814</a></dd>
+        <dt>CHECK</dt><dd>입실 15:00 · 퇴실 11:00</dd>
+      </dl>
+      <div class="bt">
+        <a class="pill-btn g" href="https://map.naver.com/p/search/%EC%B6%A9%EB%82%A8%20%ED%83%9C%EC%95%88%EA%B5%B0%20%EC%86%8C%EC%9B%90%EB%A9%B4%20%EC%8B%9C%EB%AA%A9%EA%B8%B8%20196" target="_blank" rel="noopener">네이버 지도</a>
+        <a class="pill-btn o" href="https://map.kakao.com/?q=%EC%B6%A9%EB%82%A8%20%ED%83%9C%EC%95%88%EA%B5%B0%20%EC%86%8C%EC%9B%90%EB%A9%B4%20%EC%8B%9C%EB%AA%A9%EA%B8%B8%20196" target="_blank" rel="noopener">카카오맵</a>
+        <button class="pill-btn o" id="copyAddr" type="button">주소 복사</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="flogo"><b>MY KIDS</b><small>POOL VILLA · TAEAN</small></div>
+    <div class="fi">
+      <p>업체명 마이키즈풀빌라 · 대표자 원충연 · 사업자등록번호 648-33-01167</p>
+      <p>주소 충남 태안군 소원면 시목길 196 · 예약문의 010-2814-4814</p>
+      <p>계좌 수협 2010-1056-7494 전미영 / 신협 132-143-930831 김정이</p>
+    </div>
+    <p class="cp">© MYKIDS POOL VILLA. ALL RIGHTS RESERVED.</p>
+  </div>
+</footer>
+
+<div class="fab" id="fab"><button class="ev" type="button" id="fabEv">EVENT</button><a class="rv" href="#" data-rsv>예약<br>하기</a></div>
+<div class="mbar" id="mbar"><a href="tel:01028144814">전화문의</a><button type="button" id="mbEv">이벤트</button><a class="r" href="#" data-rsv>실시간 예약</a></div>
+
+<div class="mmodal" id="roomModal" role="dialog" aria-modal="true" aria-label="객실 상세"><div class="rm" id="rmBox"></div></div>
+
+<div class="mmodal" id="popModal" role="dialog" aria-modal="true" aria-label="이벤트 안내">
+  <div class="pop">
+    <div class="pop-hd"><b>Special<em>for you!</em></b><span id="popCnt">1 / 1</span><button class="pop-x" id="popX" aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+    <div class="pop-track" id="popTrack"></div>
+    <div class="pop-ft">
+      <label><input type="checkbox" id="popToday"> 오늘 하루 보지 않기</label>
+      <div class="pnav"><button class="ar" id="popPrev" aria-label="이전">‹</button><button class="ar" id="popNext" aria-label="다음">›</button><button class="pclose" id="popClose">닫기</button></div>
+    </div>
+  </div>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+  <div class="lb-top"><div><b id="lbTitle"></b><span id="lbCnt"></span></div><button id="lbX" aria-label="닫기">×</button></div>
+  <div class="lb-stage" id="lbStage"><img id="lbImg" alt=""><button class="lb-nav p" id="lbP" aria-label="이전 사진">‹</button><button class="lb-nav n" id="lbN" aria-label="다음 사진">›</button></div>
+  <div class="lb-th" id="lbTh"></div>
+</div>
+
+<script>
+{
+const EVENTS_=(typeof EVENTS!=="undefined"&&EVENTS)||window.MK_EVENTS||[];
+const SITE=(typeof MK_SITE!=="undefined"&&MK_SITE)||window.MK_SITE||{};
+const RSV="http://rsvt.co.kr/rsvt_web/index.html?p_id=mykids";
+const NAVER=SITE.naver||"https://map.naver.com/p/search/%EB%A7%88%EC%9D%B4%ED%82%A4%EC%A6%88%ED%92%80%EB%B9%8C%EB%9D%BC";
+const BASE="images/";
+const isUrl=k=>/^https?:|\./.test(k);
+const IV="?v=3";const F=k=>isUrl(k)?k:BASE+"full/"+k+".jpg"+IV;
+const S=k=>isUrl(k)?k:BASE+"small/"+k+".jpg"+IV;
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const PH={"ex":[["04323","play"],["04557","garden"],["04560","bbq"],["04325","play"],["04337","garden"],["04365","view"],["04348","bbq"],["04326","play"],["04558","garden"],["04564","bbq"],["04555","play"],["04559","garden"],["04327","play"],["04338","garden"],["04349","bbq"],["04553","view"],["04328","play"],["04561","garden"],["04565","bbq"],["04329","play"],["04562","garden"],["04356","bbq"],["04330","play"],["04341","garden"],["04331","play"],["04373","view"],["04566","bbq"],["04563","garden"],["04332","play"],["04568","garden"],["04357","bbq"],["04333","play"],["04342","garden"],["04567","bbq"],["04589","play"],["04569","garden"],["04374","view"],["04334","play"],["04358","bbq"],["04570","garden"],["04335","play"],["04343","garden"],["04577","bbq"],["04336","play"],["04571","garden"],["04339","play"],["04359","bbq"],["04554","view"],["04572","garden"],["04340","play"],["04578","bbq"],["04346","garden"],["04344","play"],["04573","garden"],["04360","bbq"],["04345","play"],["04375","view"],["04574","garden"],["04590","play"],["04581","bbq"],["04347","garden"],["04352","play"],["04361","bbq"],["04575","garden"],["04353","play"],["04576","garden"],["04582","bbq"],["04551","view"],["04354","play"],["04351","garden"],["04355","play"],["04362","bbq"],["04579","garden"],["04367","play"],["04583","bbq"],["04580","garden"],["04368","play"],["04556","view"],["04363","bbq"],["04366","garden"],["04369","play"],["04585","garden"],["04591","play"],["04584","bbq"],["04586","garden"],["04371","play"],["04364","bbq"],["04552","view"],["04370","garden"],["04372","play"],["04587","bbq"],["04588","garden"],["04377","play"]],"r1":["04443","04444","04445","04446","04447","04448","04449","04450","04451","04452","04453","04454","04455","04456","04457","04458","04459","04460","04461","04462","04463","04464","04465","04466","04467","04468","04469","04470","04471","04472","04473","04474","04475","04476","04477","04478","04479","04480","04481","04482","04483","04484","04485","04486","04487","04488","04489","04546","04547","04548","04549","04550"],"r2":["04379","04380","04381","04382","04383","04384","04385","04386","04387","04388","04389","04390","04391","04392","04393","04394","04395","04396","04397","04398","04399","04400","04401","04402","04403","04404","04405","04406","04407","04408","04409","04410","04411","04412","04413","04414","04415","04416","04417","04418","04419","04420","04421","04422","04423","04424","04425","04426","04427","04428","04429","04430","04431","04432","04433","04434","04435","04436","04437","04438","04439","04440","04441","04442"],"r3":["04490","04491","04492","04493","04494","04495","04496","04497","04498","04499","04500","04501","04502","04503","04504","04505","04506","04507","04508","04509","04510","04511","04512","04513","04514","04515","04516","04517","04518","04519","04520","04521","04522","04523","04524","04525","04526","04527","04528","04529","04530","04531","04532","04533","04534","04535","04536","04537","04538","04539","04540","04541","04542","04543","04544","04545"]};
+const AMEN="침대 4, 침구류, 벽걸이 TV 3대, 시스템 에어컨, 식탁, 냉장고, 식기세척기, 전기쿡탑, 전자레인지, 커피포트, 전기밥솥, 취사도구, 화장대, 헤어드라이기, 욕실, 세면도구, 1층 개별 테라스, 2층 테라스";
+const ROOMS=[
+ {id:"r1",name:"My One",ko:"마이 원 (1동)",cap:"기준 3명 / 최대 8명",desc:"놀이 슬라이드가 있는 거실과 개별 실내수영장, PC 게임룸을 갖춘 복층 독채",cover:"r1/04447"},
+ {id:"r2",name:"My Chu",ko:"마이 쮸 (2동)",cap:"기준 3명 / 최대 8명",desc:"캔디숍 테마 키즈존과 미끄럼틀 실내수영장이 있는 동화 같은 독채",cover:"r2/04383"},
+ {id:"r3",name:"My Jjang",ko:"마이 짱 (3동)",cap:"기준 3명 / 최대 10명",desc:"게이밍 PC 2대와 오락실 게임기, 타요 침대까지 갖춘 가장 넓은 독채",cover:"r3/04490"}
+];
+ROOMS.forEach(r=>{const l=PH[r.id].map(n=>r.id+"/"+n);r.photos=[r.cover,...l.filter(k=>k!==r.cover)]});
+const FAC=[
+ {k:"야외수영장",e:"Outdoor Pool",img:"r3/04525",d:"중대형 풀장(12m×8m, 성인 이용 가능) + 영유아 미니풀장(5m×1.6m). 전용 미끄럼틀, 썬베드, 티테이블, 썬쉐이드, 물총놀이.",f:"하절기 6~9월 운영 · 장마·우천 시 미운영"},
+ {k:"실내 개별수영장",e:"Indoor Pool",img:"r2/04434",d:"객실별 실내 개별수영장(6.3m×3.2m). 전용 미끄럼틀, 튜브, 구명조끼, 간이 샤워부스.",f:"온수 50,000원 / 70,000원 (예약 시 필수 선택)"},
+ {k:"미니축구장 · 잔디운동장",e:"Playground",img:"ex/04353",d:"아이들이 마음껏 뛰어놀 수 있는 초록 잔디 공간. 돗자리, 텐트, 캠핑장비 사용 가능."},
+ {k:"야외놀이터",e:"Kids Park",img:"ex/04328",d:"비행기 바이킹, 미끄럼틀, 자동차·비행기 시소, 회전목마, 전동자동차, 전동바이크, 타요 놀이타워 등 다양한 놀이·체험시설."},
+ {k:"키즈 놀이시설",e:"Kids Zone",img:"r2/04426",d:"대형 정글짐, 방방 트램폴린, 1·2층 꽈배기 미끄럼틀과 각종 놀이도구 장난감."},
+ {k:"키즈 카트장",e:"Kids Kart",img:"ex/04344",d:"아이들이 직접 운전해 보는 전동 자동차와 카트."},
+ {k:"게임 & PC",e:"Game Room",img:"r3/04506",d:"배그, 롤, 발로란트 등 최신 게임이 가능한 게이밍 PC(3동 2대, 32인치 와이드 모니터)와 2,000~5,000가지 오락실 게임기."},
+ {k:"실내 BBQ",e:"Indoor BBQ",img:"r2/04390",d:"원적외선 바이오 전기그릴. 날씨와 상관없이 언제든 이용 가능.",f:"인원 무관 20,000원"},
+ {k:"야외 캠핑 BBQ & 불멍",e:"Camping BBQ",img:"ex/04567",d:"조명 아래 캠핑 바비큐와 불멍. 마시멜로, 고구마 굽기 가능(개별 준비).",f:"BBQ 50,000원 · 불멍 30,000원"},
+ {k:"패밀리가든 꽃밭길",e:"Family Garden",img:"ex/04351",d:"대형 달 벤치 포토존과 계절마다 다양하게 피어나는 미니 수목원."},
+ {k:"안심 케어존",e:"Safe Care",img:"r2/04418",d:"대형 공기청정기, 얼음정수기, 식기세척기. 코웨이 주기 케어로 매트리스·프레임·바닥·벽 먼지와 진드기, 세균까지 살균 소독."},
+ {k:"편의용품 · 어메니티",e:"Amenity",img:"r2/04438",d:"아기 식탁의자 기본 세팅, 친환경 소재 식기류와 아이 용품. 저렴한 제품으로 구성하지 않습니다."}
+];
+const TRAV=[
+ ["안면도 쥬라기박물관","국내 최대 규모의 공룡 화석 진품을 보유한 자연사박물관. AR·VR 체험관과 천문과학관도 함께 있어 아이와 가기 좋습니다."],
+ ["만리포해수욕장","완만한 수심과 1km 가까이 이어진 넓은 백사장의 태안 대표 해변. 소나무 숲과 싱싱한 해산물이 함께합니다."],
+ ["천리포수목원","민병갈 설립자가 일군 국내 최초의 사립 수목원. 봄이면 다양한 목련이 장관을 이룹니다."],
+ ["태안 해변길 (바라길)","학암포에서 신두리 해안사구까지 이어지는 12km 해변·솔숲 길. 학암포 자연관찰로는 아이와 생태 공부하기에 좋습니다."],
+ ["신두리 해안사구","1만 5천 년에 걸쳐 바람이 쌓아 올린 국내 최대 모래언덕. 태안만의 독특한 생태 관광지입니다."],
+ ["안면암","부교를 따라 바다 위를 걸어 여우섬까지 건너가는 사찰. 물이 빠지면 갯벌 생물 관찰도 즐겁습니다."],
+ ["태안해안국립공원","130여 개의 섬과 해수욕장, 기암괴석이 어우러진 해안 국립공원."],
+ ["네이처월드","낮에는 튤립·백합 꽃축제, 밤에는 600만 개 LED 빛축제가 연중 열리는 테마파크."],
+ ["안면도 자연휴양림","수령 100년 안팎의 안면송이 울창한 국내 유일의 소나무 단순림."]
+];
+const EXCAT=[["view","전경 · 주차"],["play","키즈 놀이"],["garden","정원 · 포토존"],["bbq","바비큐 · 캠핑"]];
+const HERO=["ex/04585","ex/04328","ex/04591","ex/04342","ex/04555"];
+const CIRC=[["POOL","실내 개별수영장","r1/04547",1],["KIDS ZONE","키즈 놀이시설","r2/04426",4],["BBQ","캠핑 바비큐","ex/04567",8],["GARDEN","패밀리가든","ex/04351",9]];
+
+/* links */
+document.querySelectorAll("[data-rsv]").forEach(a=>{a.href=RSV;a.target="_blank";a.rel="noopener"});
+document.querySelectorAll("[data-naver]").forEach(a=>a.href=NAVER);
+document.querySelectorAll("img[data-k]").forEach(im=>{im.src=F(im.dataset.k);im.loading="lazy"});
+
+/* header / drawer / floating */
+const hd=$("#hd"),fab=$("#fab"),mbar=$("#mbar");
+const onScroll=()=>{const y=scrollY;hd.classList.toggle("on",y>60);const s=y>innerHeight*.6;fab.classList.toggle("on",s);mbar.classList.toggle("on",s)};
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+const dr=$("#drawer");const setNav=o=>{dr.classList.toggle("open",o);dr.setAttribute("aria-hidden",!o);document.body.style.overflow=o?"hidden":""};
+$("#openNav").onclick=()=>setNav(true);$("#closeNav").onclick=()=>setNav(false);
+dr.addEventListener("click",e=>{if(e.target===dr||e.target.closest("a.m"))setNav(false)});
+
+/* hero */
+const hm=$("#heroMedia"),meta=$("#heroMeta");
+if(SITE.youtube){const id=encodeURIComponent(String(SITE.youtube).trim());
+ hm.innerHTML=`<div class="yt"><iframe src="https://www.youtube.com/embed/${id}?autoplay=1&mute=1&loop=1&playlist=${id}&controls=0&rel=0&playsinline=1&modestbranding=1" allow="autoplay; encrypted-media" title="마이키즈풀빌라 영상"></iframe></div>`}
+else if(SITE.heroVideo){const v=document.createElement("video");v.src=/^https?:/.test(SITE.heroVideo)?SITE.heroVideo:BASE+SITE.heroVideo;v.poster=F(HERO[0]);v.muted=true;v.loop=true;v.autoplay=true;v.playsInline=true;v.setAttribute("playsinline","");hm.appendChild(v);v.play().catch(()=>{});
+ meta.innerHTML=`<button class="snd" type="button">SOUND</button>`;const sb=meta.firstChild;sb.onclick=()=>{v.muted=!v.muted;sb.textContent=v.muted?"SOUND":"MUTE";if(!v.muted)v.play().catch(()=>{})}}
+else{hm.innerHTML=HERO.map((k,i)=>`<div class="slide${i?"":" on"}" style="background-image:url('${F(k)}')"></div>`).join("");
+ const sl=[...hm.children];let hi=0;setInterval(()=>{sl[hi].classList.remove("on");hi=(hi+1)%sl.length;sl[hi].classList.add("on")},6000)}
+
+/* modal helpers */
+const openModal=m=>{m.classList.add("open");document.body.style.overflow="hidden"};
+const closeModal=m=>{m.classList.remove("open");if(!document.querySelector(".mmodal.open,.lb.open"))document.body.style.overflow=""};
+
+/* about circles */
+$("#circles").innerHTML=CIRC.map(([e,k,img,f])=>`<button type="button" data-f="${f}" class="reveal"><div class="c"><img src="${S(img)}" alt="${k}" loading="lazy"></div><b>${e}</b><span>${k}</span></button>`).join("");
+
+/* rooms */
+const rt=$("#rtrack");
+rt.innerHTML=ROOMS.map((r,i)=>`<button class="rcard" type="button" data-i="${i}"><div class="ph"><img src="${F(r.cover)}" alt="${r.ko}" loading="lazy"></div><div class="card"><div class="no">0${i+1}</div><h3>${r.name}</h3><div class="ko">${r.ko}</div><div class="cap">${r.cap}</div><span class="cnt">객실 사진 ${r.photos.length}장 보기</span></div></button>`).join("");
+rt.addEventListener("click",e=>{const b=e.target.closest(".rcard");if(b)openRoom(ROOMS[+b.dataset.i])});
+const rstep=d=>{const c=rt.querySelector(".rcard");if(c)rt.scrollBy({left:d*(c.offsetWidth+28),behavior:"smooth"})};
+$("#rPrev").onclick=()=>rstep(-1);$("#rNext").onclick=()=>rstep(1);
+$("#viewRooms").onclick=()=>openRoom(ROOMS[0]);
+const rm=$("#roomModal");let cur=null;
+function openRoom(r){cur=r;
+ const nav=ROOMS.map(x=>`<button type="button" class="pill-btn ${x===r?"":"o"}" data-r="${x.id}" style="padding:8px 14px;font-size:12.5px">${x.ko}</button>`).join("");
+ $("#rmBox").innerHTML=`<button class="x" aria-label="닫기">×</button>
+ <div class="body"><div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:22px">${nav}</div><h3>${r.name}</h3><p class="cap">${r.ko} · 독채 풀빌라 · ${r.cap}</p><p>${r.desc}</p>
+ <h5>객실 집기</h5><p>${AMEN}</p>
+ <h5>객실 예약 공지 (3개동 공통)</h5><ul><li>성인은 최대 6인까지 예약 가능 (3가족 이상 불가)</li><li>더블 패밀리 침대 2 / 매트리스 4개 구성</li><li>추가 침구: 6인까지 미지급, 7~8인 이불 1세트${r.id==="r3"?", 9인 이상 이불장 1세트 + 추가 1세트":""}</li><li>수건: 1박 인원수×2 (세면 + 바스 타월)</li><li>코웨이 매트리스 홈 케어로 위생 관리</li></ul>
+ <div style="margin-top:24px"><a class="pill-btn g" href="${RSV}" target="_blank" rel="noopener">${r.ko} 예약하기</a></div><span class="pc">사진 ${r.photos.length}장 · 누르면 크게 볼 수 있어요</span></div>
+ <div class="shots"><div class="sg">${r.photos.map((k,j)=>`<button data-j="${j}" aria-label="사진 ${j+1} 크게 보기"><img src="${j?S(k):F(k)}" alt="${r.ko} 사진 ${j+1}" loading="lazy"></button>`).join("")}</div></div>`;
+ openModal(rm);rm.querySelector(".body").scrollTop=0;rm.querySelector(".shots").scrollTop=0;rm.querySelector(".x").focus()}
+rm.addEventListener("click",e=>{if(e.target===rm||e.target.closest(".x"))return closeModal(rm);const n=e.target.closest("[data-r]");if(n)return openRoom(ROOMS.find(x=>x.id===n.dataset.r));const s=e.target.closest(".sg button");if(s&&cur)openLB(cur.photos,+s.dataset.j,cur.name+" · "+cur.ko)});
+
+/* lightbox */
+const lb=$("#lb");let L=[],li=0;
+const show=i=>{li=(i+L.length)%L.length;$("#lbImg").src=F(L[li]);$("#lbCnt").textContent=`${li+1} / ${L.length}`;
+ [...$("#lbTh").children].forEach((t,j)=>t.classList.toggle("on",j===li));const t=$("#lbTh").children[li];if(t)t.scrollIntoView({block:"nearest",inline:"center"});
+ [1,-1].forEach(d=>{const im=new Image();im.src=F(L[(li+d+L.length)%L.length])})};
+function openLB(list,i,title){L=list;$("#lbTitle").textContent=title;$("#lbTh").innerHTML=list.map((k,j)=>`<button data-j="${j}" aria-label="사진 ${j+1}"><img src="${S(k)}" alt="" loading="lazy"></button>`).join("");lb.classList.add("open");document.body.style.overflow="hidden";show(i);$("#lbX").focus()}
+const closeLB=()=>{lb.classList.remove("open");if(!document.querySelector(".mmodal.open"))document.body.style.overflow=""};
+$("#lbX").onclick=closeLB;$("#lbP").onclick=()=>show(li-1);$("#lbN").onclick=()=>show(li+1);
+$("#lbTh").addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(+b.dataset.j)});
+let tx=null;$("#lbStage").addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passive:true});
+$("#lbStage").addEventListener("touchend",e=>{if(tx===null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>40)show(li+(d<0?1:-1));tx=null});
+$("#lbStage").addEventListener("click",e=>{if(e.target.id==="lbStage")closeLB()});
+
+/* facility slider */
+let fi=0,ft=null;
+$("#fimg").innerHTML=FAC.map((f,i)=>`<img src="${i?S(f.img):F(f.img)}" data-full="${F(f.img)}" alt="${f.k}" class="${i?"":"on"}" loading="lazy">`).join("");
+$("#fthumbs").innerHTML=FAC.map((f,i)=>`<button type="button" data-i="${i}"><img src="${S(f.img)}" alt="" loading="lazy"><small>${f.k}</small></button>`).join("");
+const fgo=i=>{fi=(i+FAC.length)%FAC.length;const f=FAC[fi];
+ $("#ftx").innerHTML=`<div class="k">${f.k}</div><h3>${f.e}</h3><p>${f.d}</p>${f.f?`<span class="fee">${f.f}</span>`:""}<div class="ctl"><button class="sq" id="fP" aria-label="이전 시설">‹</button><button class="sq" id="fN" aria-label="다음 시설">›</button><span>${String(fi+1).padStart(2,"0")} / ${String(FAC.length).padStart(2,"0")}</span></div>`;
+ $("#fP").onclick=()=>{fgo(fi-1);rst()};$("#fN").onclick=()=>{fgo(fi+1);rst()};
+ [...$("#fimg").children].forEach((im,j)=>{if(j===fi&&im.src!==im.dataset.full)im.src=im.dataset.full;im.classList.toggle("on",j===fi)});
+ [...$("#fthumbs").children].forEach((b,j)=>b.classList.toggle("on",j===fi));
+ const tb=$("#fthumbs").children[fi];if(tb){const p=$("#fthumbs");p.scrollTo({left:tb.offsetLeft-p.clientWidth/2+tb.offsetWidth/2,behavior:"smooth"})}};
+const rst=()=>{clearInterval(ft);ft=setInterval(()=>fgo(fi+1),5500)};
+$("#fthumbs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){fgo(+b.dataset.i);rst()}});
+$("#fimg").addEventListener("click",()=>openLB(FAC.map(f=>f.img),fi,"Facility"));
+fgo(0);rst();
+const toFac=i=>{fgo(i);rst();document.getElementById("facility").scrollIntoView({behavior:"smooth"})};
+document.querySelectorAll("[data-f]").forEach(b=>b.addEventListener("click",()=>toFac(+b.dataset.f)));
+
+/* events */
+const today=new Date();today.setHours(0,0,0,0);
+const inRange=ev=>{const s=ev.start?new Date(ev.start+"T00:00"):null,en=ev.end?new Date(ev.end+"T23:59"):null;return(!s||s<=new Date())&&(!en||en>=today)};
+const live=EVENTS_.filter(ev=>ev.show!==false&&inRange(ev));
+const period=ev=>ev.start||ev.end?`${(ev.start||"").replace(/-/g,".")} ~ ${(ev.end||"").replace(/-/g,".")}`:"상시 진행";
+const lnk=ev=>{const u=ev.link?esc(ev.link):RSV;return ev.link&&ev.link.startsWith("#")?`href="${u}"`:`href="${u}" target="_blank" rel="noopener"`};
+const img=ev=>esc(F(ev.image||"ex/04579"));
+let oc="전체";const cats=["전체",...new Set(live.map(e=>e.cat).filter(Boolean))];
+const drawOff=()=>{const list=oc==="전체"?live:live.filter(e=>e.cat===oc);
+ $("#offChips").innerHTML=cats.map(c=>`<button data-c="${esc(c)}" class="${c===oc?"on":""}">${esc(c)}</button>`).join("");
+ $("#offGrid").innerHTML=list.length?list.map((ev,i)=>`<a class="oc" ${lnk(ev)}><div class="ph"><img src="${img(ev)}" alt="" loading="lazy"></div><span class="num">${String(i+1).padStart(2,"0")} <span class="tag">${esc(ev.tag)}</span></span><h3>${esc(ev.title)}</h3><p>${esc(ev.desc)}</p><div class="dt">${period(ev)}</div></a>`).join(""):`<p style="grid-column:1/-1;text-align:center;color:var(--soft)">진행 중인 이벤트가 없습니다.</p>`};
+$("#offChips").addEventListener("click",e=>{const b=e.target.closest("button");if(b){oc=b.dataset.c;drawOff()}});
+drawOff();
+
+/* popup */
+const pm=$("#popModal"),pt=$("#popTrack");let pl=[];
+const pidx=()=>{const c=pt.firstElementChild;return c?Math.round(pt.scrollLeft/c.offsetWidth):0};
+const pcount=()=>{$("#popCnt").textContent=`${Math.min(pidx()+1,pl.length)} / ${pl.length}`};
+const openPop=list=>{pl=list;if(!list.length)return;pt.innerHTML=list.map(ev=>`<a class="pc2" ${lnk(ev)}><div class="ph"><img src="${img(ev)}" alt="" loading="lazy"><span class="bdg">${esc(ev.tag)}</span></div><div class="tx"><h3>${esc(ev.title)}</h3><p>${esc(ev.desc)}</p></div></a>`).join("");
+ pt.style.gridAutoColumns=list.length===1?"100%":"";pm.querySelector(".pop").style.width=list.length===1?"min(400px,100%)":"";openModal(pm);pt.scrollLeft=0;pcount();$("#popClose").focus()};
+const pstep=d=>{const c=pt.firstElementChild;if(!c)return;const max=pt.scrollWidth-pt.clientWidth;let x=pt.scrollLeft+d*c.offsetWidth;if(x>max+2)x=0;if(x<-2)x=max;pt.scrollTo({left:x,behavior:"smooth"})};
+$("#popPrev").onclick=()=>pstep(-1);$("#popNext").onclick=()=>pstep(1);pt.addEventListener("scroll",pcount,{passive:true});
+const KEY="mykids_pop_hide";
+$("#popX").onclick=()=>$("#popClose").click();$("#popClose").onclick=()=>{if($("#popToday").checked){try{localStorage.setItem(KEY,new Date().toDateString())}catch(e){}}closeModal(pm)};
+pm.addEventListener("click",e=>{if(e.target===pm)closeModal(pm)});
+[$("#openPop"),$("#fabEv"),$("#mbEv")].forEach(b=>b.onclick=()=>openPop(live));
+let hid=false;try{hid=localStorage.getItem(KEY)===new Date().toDateString()}catch(e){}
+const pf=live.filter(e=>e.popup);if(!hid&&pf.length)setTimeout(()=>openPop(pf),800);
+setInterval(()=>{if(pm.classList.contains("open")&&!pm.matches(":hover"))pstep(1)},5000);
+
+/* gallery */
+const FEAT=["ex/04585","r2/04382","ex/04328","r1/04447","ex/04591","r3/04490","ex/04342","r2/04430","ex/04567","r3/04520"];
+const GC=[["all","전체"],...EXCAT,["r1","마이 원 (1동)"],["r2","마이 쮸 (2동)"],["r3","마이 짱 (3동)"]];
+const gl=c=>c==="all"?[...new Set([...FEAT,...PH.ex.map(([n])=>"ex/"+n),...["r1","r2","r3"].flatMap(r=>PH[r].map(n=>r+"/"+n))])]
+ :c.startsWith("r")?PH[c].map(n=>c+"/"+n):PH.ex.filter(([,t])=>t===c).map(([n])=>"ex/"+n);
+let gc="all",gs=0,gi=[];const STEP=()=>innerWidth<760?12:20;
+const gn=()=>GC.find(c=>c[0]===gc)[1];
+const gd=reset=>{if(reset){gi=gl(gc);gs=0;$("#galGrid").innerHTML=""}
+ const nx=gi.slice(gs,gs+STEP());
+ $("#galGrid").insertAdjacentHTML("beforeend",nx.map((k,j)=>{const i=gs+j,w=i%10===0||i%10===6;return`<button data-j="${i}" class="${w?"w":""}" aria-label="사진 ${i+1} 크게 보기"><img src="${w?F(k):S(k)}" alt="${gn()} 사진 ${i+1}" loading="lazy"></button>`}).join(""));
+ gs+=nx.length;$("#galMore").hidden=gs>=gi.length;$("#galCount").textContent=`${gn()} · ${Math.min(gs,gi.length)} / ${gi.length}장`;
+ $("#galTabs").innerHTML=GC.map(([k,v])=>`<button data-c="${k}" class="${k===gc?"on":""}">${v}</button>`).join("")};
+$("#galTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){gc=b.dataset.c;gd(true)}});
+$("#galMore").onclick=()=>gd(false);
+$("#galGrid").addEventListener("click",e=>{const b=e.target.closest("button");if(b)openLB(gi,+b.dataset.j,"Gallery · "+gn())});
+gd(true);
+
+/* travel */
+$("#tlist").innerHTML=TRAV.map(([t,d],i)=>`<div><span>${String(i+1).padStart(2,"0")}</span><h4>${t}</h4><p>${d}</p></div>`).join("");
+
+/* keys */
+addEventListener("keydown",e=>{
+ if(lb.classList.contains("open")){if(e.key==="Escape")closeLB();if(e.key==="ArrowRight")show(li+1);if(e.key==="ArrowLeft")show(li-1);return}
+ if(e.key==="Escape"){closeModal(rm);closeModal(pm);setNav(false)}
+ if(pm.classList.contains("open")&&(e.key==="ArrowRight"||e.key==="ArrowLeft"))pstep(e.key==="ArrowRight"?1:-1)});
+
+$("#copyAddr").onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText("충남 태안군 소원면 시목길 196");b.textContent="복사 완료"}catch(err){b.textContent="시목길 196"}setTimeout(()=>b.textContent="주소 복사",1800)};
+
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
