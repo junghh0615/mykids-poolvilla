@@ -143,6 +143,8 @@ header.on{background:rgba(250,246,240,.96);color:var(--ink);box-shadow:0 1px 0 v
 .rcard .card .cap{margin-top:8px;font-size:13px;color:var(--soft)}
 .rcard .card .cnt{display:inline-block;margin-top:14px;padding:6px 14px;border-radius:30px;background:var(--cream);font-size:12px;color:var(--ink)}
 .rnav{display:flex;justify-content:center;gap:10px}
+@media(min-width:1000px){.rtrack{justify-content:center;overflow:visible;padding:6px 0 40px}.rcard{flex:0 0 calc((min(1240px,92vw) - 56px)/3)}.rcard .card{width:84%;margin-top:-64px;padding:22px 16px 20px}.rcard .card h3{font-size:28px}.rnav{display:none}}
+@media(max-width:999px){.rtrack{padding:6px 9vw 34px}.rcard{flex-basis:82vw}}
 .sq{width:50px;height:50px;border:0;background:#3a332d;color:#fff;font-size:18px;display:grid;place-items:center;transition:.3s}
 .sq:hover{background:var(--green)}
 .sq.lt{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
